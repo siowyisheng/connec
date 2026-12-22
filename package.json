@@ -1,0 +1,30 @@
+{
+  "name": "fitb",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "e2e": "node e2e/loop.mjs",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.3.1",
+    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/patrick-hand": "^5.3.1",
+    "perfect-freehand": "^1.2.3",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.2.2",
+    "@cloudflare/vitest-plugin": "^1.13.2",
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@preact/preset-vite": "^2.10.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^4.1.0 || ^5.0.0",
+    "wrangler": "^4.176.2"
+  }
+}
