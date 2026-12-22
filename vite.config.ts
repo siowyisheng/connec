@@ -1,5 +1,8 @@
-import { cloudflare } from "@cloudflare/vite-plugin";
 import preact from "@preact/preset-vite";
 import { defineConfig } from "vite";
 
-export default defineConfig({ plugins: [preact(), cloudflare()] });
+// `npm run dev` also starts Wrangler, which runs the server on 8787.
+export default defineConfig({
+  plugins: [preact()],
+  server: { proxy: { "/api": { target: "http://localhost:8787", ws: true } } },
+});
