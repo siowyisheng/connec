@@ -40,8 +40,12 @@ _Avoid_: Field, input, box
 What a participant puts in response to a blank, as text or drawing.
 _Avoid_: Response, submission, reply
 
+**Reply**:
+What a participant adds in response to the other participant's answer or reply.
+_Avoid_: Comment, message, answer, reaction
+
 **Crossed-out space**:
-The visible mark left where a participant removed their own work. The removed content no longer exists. A prompt that has been answered cannot be removed.
+The visible mark left where a participant removed their own unanswered prompt. The removed content no longer exists. Answers, and prompts that have been answered, cannot be removed.
 _Avoid_: Deleted item, hidden item
 
 ### Exchanging and ending
@@ -52,10 +56,22 @@ _Avoid_: Submit, send, turn
 
 **Swap**:
 The single moment when both sheets change hands, once both participants have offered.
-_Avoid_: Turn, round, exchange
+_Avoid_: Turn, exchange
+
+**Round**:
+The stretch of writing between one swap and the next. Both participants write during the same round; it is not a turn.
+_Avoid_: Turn, move
+
+**Last round for new blanks**:
+The round after which no new prompts can be added, by agreement of both participants. Either can suggest it.
+_Avoid_: Final round, last blank
+
+**Closing round**:
+The round that follows, in which participants can only answer and reply. The session closes when it ends.
+_Avoid_: Last round, final blank
 
 **Close**:
-The ending both participants agree to.
+The ending both participants agree to, reached at the end of the closing round.
 _Avoid_: Finish, submit, leave
 
 **Leave**:
@@ -63,7 +79,7 @@ One participant ending the session without the other's agreement.
 _Avoid_: Close, quit, abandon
 
 **Original**:
-The sheet a participant keeps after a close: the one the other participant started.
+The true version of a sheet once the session has ended, kept by the participant who did not start it.
 _Avoid_: Master, final
 
 **Copy**:
