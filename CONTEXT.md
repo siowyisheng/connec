@@ -41,12 +41,12 @@ What a participant puts in response to a blank, as text or drawing.
 _Avoid_: Response, submission, reply
 
 **Reply**:
-What a participant adds in response to the other participant's answer or reply.
+What a participant adds in response to the other participant's answer or reply, usually as text. It never contains a blank.
 _Avoid_: Comment, message, answer, reaction
 
-**Crossed-out space**:
-The visible mark left where a participant removed their own unanswered prompt. The removed content no longer exists. Answers, and prompts that have been answered, cannot be removed.
-_Avoid_: Deleted item, hidden item
+**Set**:
+The state of everything on a sheet once it has been through a swap: permanent, and no longer editable or removable by anyone.
+_Avoid_: Locked, submitted, published
 
 ### Exchanging and ending
 
